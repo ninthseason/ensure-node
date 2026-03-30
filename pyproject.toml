@@ -1,0 +1,23 @@
+[project]
+name = "ensure-node"
+version = "0.0.0"
+description = "Ensure Node.js to be installed."
+readme = "README.md"
+authors = [
+    { name = "Kl1nge5", email = "ninthseason@qq.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "tqdm>=4.67.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.18,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+    "ruff>=0.15.8",
+]
